@@ -2,6 +2,25 @@
 export const IMAGES = [
   
        {
+    "public_id": "🙏 Lord Balaji in Gold – Acrylic Painting 🙏",
+    "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797263126/Balaji_1_Display.jpg",
+      "images": [
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797263126/Balaji_1_md.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797263125/Balaji_1_Display2.jpg",
+     ],
+    "title": "🙏 Lord Balaji in Gold – Acrylic Painting 🙏",
+    "category": "Spiritual Paintings",
+    "price": 3700,
+    "originalPrice": 4200,
+    "sku": "A0111",
+    "year": 2026,
+    "size": "12 x 14 inches",
+    "description": "A majestic hand painted acrylic of Lord Balaji (Venkateswara), his radiant face framed by an intricately detailed crown, ornate circular earrings and layered jewels. Set against a shimmering gold-leaf background and surrounded by colourful flower garlands, the piece captures the divine calm and grandeur of Tirupati's beloved deity. ✅ 100% Hand painted Acrylic on Canvas with gold leaf background, framed. ✅ Rich detailing: ornate crown, signature namam, jewelled earrings & necklaces, and hand painted flower garlands. ✅ Perfect for pooja rooms, living rooms, entryways & festive or housewarming gifts. May Lord Balaji's blessings fill your home with prosperity and peace. 🪷🙏.",
+    "medium": "Acrylic on Canvas - Framed",
+    "isSold": false
+    },
+
+    {
     "public_id": "🦚 Divine Melody – Lord Krishna Acrylic Painting 🦚",
     "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1790854215/Shreeji_with_Flute_Display5.jpg",
       "images": [
@@ -21,6 +40,7 @@ export const IMAGES = [
     "medium": "Acrylic on Streched Canvas",
     "isSold": false
     },
+
      {
     "public_id": "🎶 Krishna's Serenade – Acrylic Painting 🎶",
     "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1790852987/ShriKrishna_Display2.jpg",
