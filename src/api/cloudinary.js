@@ -5,7 +5,8 @@ export const IMAGES = [
     "public_id": "🙏 Lord Balaji in Gold – Acrylic Painting 🙏",
     "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797263126/Balaji_1_Display.jpg",
       "images": [
-       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797263126/Balaji_1_md.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797263126/Balaji_1_Display.jpg",
+        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797263126/Balaji_1_md.jpg",
        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797263125/Balaji_1_Display2.jpg",
      ],
     "title": "🙏 Lord Balaji in Gold – Acrylic Painting 🙏",
