@@ -2,6 +2,28 @@
 export const IMAGES = [
   
        {
+    "public_id": "🔱 Nandi Trilogy: Devotional Gallery Wall Set – Acrylic Paintings 🔱",
+    "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679935/Nandi_Set_1.jpg",
+      "images": [
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679935/Nandi_Set_1.jpg",
+        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679929/Nandi_Set_2.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679931/Nandi_Big_3.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679938/Nandi_Medium_3.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679936/Nandi_Small_2.jpg",
+     ],
+    "title": "🔱 Nandi Trilogy: Devotional Gallery Wall Set – Acrylic Paintings 🔱",
+    "category": "Gallery Wall Sets",
+    "price": 30200,
+    "originalPrice": 33600,
+    "sku": "A0112",
+    "year": 2026,
+    "size": "12 x 12, 18 x 18, 30 x 30 inches",
+    "description": "A striking set of three hand painted acrylic paintings of Nandi, the sacred bull and devoted companion of Lord Shiva, made to hang together as one gallery wall. The large central canvas shows Nandi seated in adornment beneath a cosmic blue sky, with a Shivling and Trishul glowing above him. Two smaller companion pieces flank it: a profile portrait against warm golden-orange tones, and a front-facing portrait with a halo and a Trishul mark on his forehead. Together they bring devotion, strength and quiet serenity to one wall. ✅ Set of 3 hand-painted Acrylic paintings on Canvas. ✅ Rich detailing: ornate gold jewellery, a starry cosmic backdrop, Shivling and Trishul symbols & deep blue-violet tones. ✅ Perfect for pooja rooms, living rooms, meditation spaces, entryways & Shiva devotees. May Nandi's devotion and Shiva's blessings fill your home. 🙏🔱🐂🕉️.",
+    "medium": "Acrylic on Canvas",
+    "isSold": false
+    },
+
+{
     "public_id": "🙏 Lord Balaji in Gold – Acrylic Painting 🙏",
     "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797263126/Balaji_1_Display.jpg",
       "images": [
@@ -12,12 +34,115 @@ export const IMAGES = [
     "title": "🙏 Lord Balaji in Gold – Acrylic Painting 🙏",
     "category": "Spiritual Paintings",
     "price": 3700,
-    "originalPrice": 4200,
+  
     "sku": "A0111",
     "year": 2026,
     "size": "12 x 14 inches",
     "description": "A majestic hand painted acrylic of Lord Balaji (Venkateswara), his radiant face framed by an intricately detailed crown, ornate circular earrings and layered jewels. Set against a shimmering gold-leaf background and surrounded by colourful flower garlands, the piece captures the divine calm and grandeur of Tirupati's beloved deity. ✅ 100% Hand painted Acrylic on Canvas with gold leaf background, framed. ✅ Rich detailing: ornate crown, signature namam, jewelled earrings & necklaces, and hand painted flower garlands. ✅ Perfect for pooja rooms, living rooms, entryways & festive or housewarming gifts. May Lord Balaji's blessings fill your home with prosperity and peace. 🪷🙏.",
     "medium": "Acrylic on Canvas - Framed",
+    "isSold": false
+    },
+
+{
+    "public_id": "🙏 Tirupati Balaji Darshan – Acrylic Painting 🙏",
+    "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797690841/Balaji_Medium_2.jpg",
+      "images": [
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797690841/Balaji_Medium_2.jpg",
+        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679984/image_dc4a3adf.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797691015/image_bf623389.jpg",
+     ],
+    "title": "🙏 Tirupati Balaji Darshan – Acrylic Painting 🙏",
+    "category": "Spiritual Paintings",
+    "price": 10500,
+
+    "sku": "A0119",
+    "year": 2026,
+    "size": "21 x 28 inches",
+    "description": "A majestic hand painted acrylic of Lord Balaji (Venkateswara) in a symmetrical darshan view, his serene face framed by a tall jewelled crown, teardrop ear ornaments and a layered golden necklace. The sacred chakra and Shankha flank him on either side, set against a richly textured antique-gold backdrop that glows with warmth and divinity. ✅ 100% Hand painted Acrylic on Canvas with a textured gold finish, framed. ✅ Rich detailing: jewelled Kiriti crown, signature Naamam, Sudarshana chakra, Shankha & layered gold ornaments. ✅ Perfect for pooja rooms, living rooms, entryways, offices & festive or housewarming gifts. May Lord Balaji's blessings bring prosperity and peace to your home. 🪷🙏.",
+    "medium": "Acrylic on Canvas - Framed",
+    "isSold": false
+    },
+
+    {
+    "public_id": "🙏 Sri Venkateswara, Adorned in Flowers – Acrylic Painting 🙏",
+    "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797690839/Balaji_Large_1.jpg",
+      "images": [
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797690839/Balaji_Large_1.jpg",
+        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679974/Balaji_Big_1.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679974/Balaji_Big_3.jpg",
+        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679993/Balaji_Big_2.jpg",
+     ],
+    "title": "🙏 Sri Venkateswara, Adorned in Flowers – Acrylic Painting 🙏",
+    "category": "Spiritual Paintings",
+    "price": 16400,
+  
+    "sku": "A0120",
+    "year": 2026,
+    "size": "18 x 30 inches",
+    "description": "A majestic hand painted acrylic portrait of Lord Venkateswara (Balaji) in full darshan, his serene blue face framed by a richly carved crown with a glowing pink gem. Heavy gold ear ornaments, layered necklaces and a halo of colourful flower garlands surround him against a shimmering gold backdrop, bringing the splendour of Tirumala into your home. ✅ 100% Hand painted Acrylic on Canvas with a gold-leaf background. ✅ Rich detailing: jewelled Kiriti crown, signature Naamam, circular ear ornaments, layered gold necklaces & hand painted flower garlands. ✅ Perfect for pooja rooms, living rooms, entryways, offices & festive or housewarming gifts. May Lord Venkateswara's grace fill your home with prosperity and peace. 🪷🙏.",
+    "medium": "Acrylic on Canvas - Framed",
+    "isSold": false
+    },
+
+      {
+    "public_id": "🔱 Nandi, Guardian of the Cosmos – Acrylic Painting 🔱",
+    "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679931/Nandi_Big_3.jpg",
+      "images": [
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679931/Nandi_Big_3.jpg",
+        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679936/Nandi_Big_2.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679927/Nandi_Big_1.jpg",
+
+     ],
+    "title": "🔱 Nandi, Guardian of the Cosmos – Acrylic Painting 🔱",
+    "category": "Spiritual Paintings",
+    "price": 23500,
+  
+    "sku": "A0113",
+    "year": 2026,
+    "size": "30 x 30 inches",
+    "description": "A majestic hand painted acrylic of Nandi, the sacred bull and devoted companion of Lord Shiva, seated in serene devotion beneath a starry cosmic sky. A glowing Shivling and Trishul rise above him, while his ornate gold jewellery, jewelled crown, temple bell and embroidered cloth shimmer against deep blue-violet tones. Rudraksha beads rest at his feet, completing the sacred scene. ✅ 100% Hand painted Acrylic on Canvas, with gold accents and real Rudraksha beads. ✅ Rich detailing: layered gold jewellery, Trishul mark on the forehead, cosmic nebula backdrop, Shivling with crescent moon & textured golden patterns. ✅ Perfect for pooja rooms, living rooms, meditation spaces, entryways & Shiva devotees. May Nandi's devotion and Shiva's blessings fill your home. 🙏🕉️.",
+    "medium": "Acrylic on Canvas",
+    "isSold": false
+    },
+
+   {
+    "public_id": "🔱 Nandi, the Golden Halo – Acrylic Painting 🔱",
+    "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679938/Nandi_Medium_3.jpg",
+      "images": [
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679938/Nandi_Medium_3.jpg",
+        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679927/Nandi_Medium_2.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797682709/Nandi_Medium_1.jpg",
+
+     ],
+    "title": "🔱 Nandi, the Golden Halo – Acrylic Painting 🔱",
+    "category": "Spiritual Paintings",
+    "price": 6400,
+   
+    "sku": "A0114",
+    "year": 2026,
+    "size": "18 x 18 inches",
+    "description": "A powerful hand painted acrylic portrait of Nandi, the sacred bull and devoted guardian of Lord Shiva, facing the viewer with calm, watchful eyes. A glowing textured gold halo rises behind his gold-streaked horns, a golden Trishul and Om mark his forehead, and a richly textured garland rests around his neck. Soft blue and violet tones against a warm copper backdrop give the piece strength and serenity in equal measure. ✅ 100% Hand painted Acrylic on Canvas, with textured gold accents. ✅ Rich detailing: gold halo, gilded horns, Trishul and Om forehead mark, textured garland & a striking blue-violet and copper contrast. ✅ Perfect for pooja rooms, living rooms, meditation spaces, entryways & Shiva devotees. May Nandi's strength and devotion guard your home. 🙏🕉️.",
+    "medium": "Acrylic on Canvas",
+    "isSold": false
+    },
+
+      {
+    "public_id": "🔱 Nandi in Profile, Gaze of Devotion – Acrylic Painting 🔱",
+    "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679936/Nandi_Small_2.jpg",
+      "images": [
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679936/Nandi_Small_2.jpg",
+        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679927/Nandi_Small_1.jpg",
+
+     ],
+    "title": "🔱 Nandi in Profile, Gaze of Devotion – Acrylic Painting 🔱",
+    "category": "Spiritual Paintings",
+    "price": 3700,
+   
+    "sku": "A0115",
+    "year": 2026,
+    "size": "12 x 12 inches",
+    "description": "A graceful hand painted acrylic profile of Nandi, the sacred bull and devoted companion of Lord Shiva, gazing ahead in quiet devotion. Gold-banded horns, a braided nose rope, an ornate tasselled earring and a patterned forehead piece adorn his vivid blue face. The richly textured background shifts from deep red to glowing gold, giving the piece warmth, strength and calm. ✅ 100% Hand painted Acrylic on Canvas, with textured gold accents. ✅ Rich detailing: gilded horn rings, braided nose rope, jewelled earring, patterned forehead adornment & a textured red-gold backdrop. ✅ Perfect for pooja rooms, living rooms, meditation spaces, entryways & Shiva devotees. May Nandi's quiet devotion bring calm and strength to your home. 🙏🕉️.",
+    "medium": "Acrylic on Canvas",
     "isSold": false
     },
 
@@ -68,6 +193,8 @@ export const IMAGES = [
     "images": [
        "https://res.cloudinary.com/eez1bs5e/image/upload/v1790942818/Shreeji_RedRobe_Display1.jpg",
        "https://res.cloudinary.com/eez1bs5e/image/upload/v1790942819/Shreeji_RedRobe_Original.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679975/image_ee1e26d.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679973/image_54104050.jpg",
        "https://res.cloudinary.com/eez1bs5e/image/upload/v1790942818/Shreeji_RedRobe_Display2.jpg",
        "https://res.cloudinary.com/eez1bs5e/image/upload/v1790942818/Shreeji_RedRobe_Display3.jpg",
      ],
@@ -227,6 +354,81 @@ export const IMAGES = [
     "isSold": false,
     },
     
+       {
+    "public_id": "☕ Café Colours: Kitchen & Café Gallery Wall Set – Acrylic Paintings ☕",
+    "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679975/Cafe_Set_2.jpg",
+      "images": [
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679975/Cafe_Set_1.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679975/Cafe_Set_2.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1790696525/Beer_Display2.jpg",
+      "https://res.cloudinary.com/eez1bs5e/image/upload/v1790696523/Mojito_Gin_Display2.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1790696522/Mojito_Display2.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1790696526/Biscuit_Dip_Display2.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1790696524/Pancake_Display2.jpg",
+     ],
+    "title": "☕ Café Colours: Kitchen & Café Gallery Wall Set – Acrylic Paintings ☕",
+    "category": "Gallery Wall Sets",
+    "price": 12601,
+    "originalPrice": 14000,
+    "sku": "A0116",
+    "year": 2026,
+    "size": "12 x 16 inches",
+    "description": "A lively set of five hand painted acrylic still lifes on canvas, made to hang together as one gallery wall. A mint and lime mojito, a frothy mug of beer with citrus, a mint-filled glass with a lime wedge, a biscuit dipped in coffee and a tall stack of blueberry pancakes are painted in bold, expressive brushstrokes and a joyful palette. Together they turn everyday treats into a vibrant, appetising wall. ✅ Set of 5 hand-painted Acrylic paintings on Canvas. ✅ Includes: Mint, Lime & Colour, Cheers in Colour, Mojito Overflow, The Perfect Dip & Stack of Sunshine. ✅ Rich detailing: loose expressive brushwork, glossy glass and cup highlights, citrus textures & a vivid, contrasting colour palette. ✅ Perfect for kitchens, dining spaces, cafés, bar corners, restaurants & breakfast nooks. Five little pleasures, one delicious wall. 🍹🍺☕🥞.",
+    "medium": "Acrylic on Canvas",
+    "isSold": false
+    },
+
+
+           {
+    "public_id": "🌄 Nature's Calm: Set of 4 Landscape Acrylic Paintings 🌄",
+    "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797684863/Gallery_Set_2.jpg",
+      "images": [
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797684863/Gallery_Set_2.jpg",
+        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797684977/A0010_Log_Bridge_Autumn_Landscape.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797684976/A0055_Frozen_Waterfall.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797684941/A0018_Bright_Green_Landscape_with_a_Beautiful_Swan.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797684979/A0013_Beach_Landscape.jpg",
+     ],
+    "title": "🌄 Nature's Calm: Set of 4 Landscape Acrylic Paintings 🌄",
+    "category": "Gallery Wall Sets",
+    "price": 4600,
+    "originalPrice": 5600,
+    "sku": "A0117",
+    "year": 2025,
+    "size": "8 x 10 inches",
+    "description": "A curated set of four hand painted acrylic landscapes in matching dark frames, made to hang together as one gallery wall. An autumn bridge glowing over a still stream, a swan gliding through a golden sunrise pond, a palm-fringed beach at sunset with a lone sailboat, and a misty waterfall framed by purple blossoms each bring a different kind of calm, while the shared format keeps the wall looking cohesive. ✅ Set of 4 hand-painted Acrylic landscape paintings on Canvas, framed in dark brown. ✅ Includes: an autumn bridge scene, a swan at sunrise, a tropical beach sunset & a blossom waterfall. ✅ Rich detailing: glowing reflections, layered sunset skies, rippling water & vivid seasonal colour. ✅ Perfect for living rooms, bedrooms, hallways, offices & statement gallery walls. Four peaceful escapes, one beautiful wall. 🌅🦢🌴.",
+    "medium": "Acrylic on Canvas, Framed",
+    "isSold": false
+    },
+
+
+           {
+    "public_id": "❄️ Six Canvases, Six Moods: Mini Gallery Wall Set – Acrylic Paintings ❄️",
+    "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679993/Gallery_Set_1.jpg",
+      "images": [
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679993/Gallery_Set_1.jpg",
+        "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679992/Gallery_Set_1_1.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679989/IMG_20261114_003412_037.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679989/IMG_20261114_003411_980.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679984/IMG_20261114_003411_739.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679984/IMG_20261114_003411_936.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679983/IMG_20261114_003411_798.jpg",
+       "https://res.cloudinary.com/eez1bs5e/image/upload/v1797679982/IMG_20261114_003411_854.jpg",
+     ],
+    "title": "❄️ Six Canvases, Six Moods: Mini Gallery Wall Set – Acrylic Paintings ❄️",
+    "category": "Gallery Wall Sets",
+    "price": 5000,
+    "originalPrice": 6000,
+    "sku": "A0118",
+    "year": 2025,
+    "size": "8 x 8 inches",
+    "description": "A curated set of six hand painted acrylic paintings on square canvases, framed in matching black frames and made to hang together as one gallery wall. Snowy forest paths, a glowing northern lights sky, a fiery winter sunset, a little bird on a snowy branch, a bold coral bloom and a pair of stylish heels each bring a different mood, while the shared format keeps the wall looking cohesive. ✅ Set of 6 hand-painted Acrylic paintings on Square Canvas, framed in black. ✅ Includes: Winter Path at First Light, Aurora Over the Frozen River, Sunset on the Frozen Lake, Little Winter Visitor, Bloom in Coral & Her Favourite Pair. ✅ Rich detailing: snow-laden pines, shimmering aurora, glowing sunset reflections, delicate feathers & bold colour contrasts. ✅ Perfect for living rooms, bedrooms, hallways, studios, offices & statement gallery walls. Six small stories, one beautiful wall. ❄️🎨✨.",
+    "medium": "Acrylic on Canvas, Framed",
+    "isSold": false
+    },
+
+
+
         {
     "public_id": "🍺 Cheers in Colour – Acrylic Painting 🍺",
     "url": "https://res.cloudinary.com/eez1bs5e/image/upload/v1790696525/Beer_Display2.jpg",
